@@ -71,12 +71,21 @@ export default async function handler(req, res) {
     // 1) 진행 순번 읽기 (없으면 0부터 시작)
     const { text: progressText, sha: progressSha } = await fetchFile(token, PROGRESS_PATH);
     const progress = progressText ? JSON.parse(progressText) : { index: 0 };
-    const idx = progress.index % TIPS.length;
-    const tip = TIPS[idx];
 
-    // 2) 오늘 날짜의 posts.json에 새 글 추가
+    // 2) posts.json 읽고, 아직 안 올린 상식 글을 순번대로 찾는다.
+    //    (2026-11-30: 예전엔 102개를 다 쓰면 index % 길이로 처음부터 다시 올려 같은 글이 20편 중복됨 → 다 쓰면 멈춤)
     const { text: postsText, sha: postsSha } = await fetchFile(token, POSTS_PATH);
     const posts = postsText ? JSON.parse(postsText) : [];
+    const postedTitles = new Set(posts.map((p) => p.title));
+    let idx = -1;
+    for (let i = Math.max(0, progress.index || 0); i < TIPS.length; i++) {
+      if (!postedTitles.has(tipTitle(TIPS[i]))) { idx = i; break; }
+    }
+    if (idx < 0) {
+      res.status(200).json({ posted: false, reason: `준비된 상식 글 ${TIPS.length}개를 모두 올렸습니다. lib/tips.js 에 새 주제를 추가하면 이어서 올라갑니다.` });
+      return;
+    }
+    const tip = TIPS[idx];
 
     const today = new Date().toISOString().slice(0, 10);
     const post = {
