@@ -884,5 +884,16 @@
     "area_floor": "50.91㎡ / 1층 ",
     "image_url": "https://landing-page-six-virid-72.vercel.app/images/properties/2665037141.jpg",
     "post_id": "1796098505862"
+  },
+  {
+    "id": "1796176185560",
+    "article_no": "2665037350",
+    "title": "미사 사무실 임대 전용 12평 4층 상가임대",
+    "trade_type": "월세",
+    "address": "하남시 망월동",
+    "price": "보증금 1,500만원 / 월세 90만원",
+    "area_floor": "89.45㎡ / 4층 ",
+    "image_url": "https://landing-page-six-virid-72.vercel.app/images/properties/2665037350.jpg",
+    "post_id": "1796176175029"
   }
 ]
