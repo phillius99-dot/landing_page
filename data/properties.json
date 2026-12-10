@@ -188,7 +188,9 @@
     "price": "3,000/270",
     "area_floor": "계약95.19㎡ / 저층",
     "image_url": "https://landing-page-six-virid-72.vercel.app/images/properties/2653046451.jpg",
-    "post_id": "1791083704292"
+    "post_id": "1791083704292",
+    "status": "거래완료",
+    "sold_at": "2026-12-10"
   },
   {
     "id": "1791083719742",
@@ -619,7 +621,9 @@
     "price": "보증금 2,000만원 / 월세 150만원",
     "area_floor": "181.81㎡ / 5층 ",
     "image_url": "https://landing-page-six-virid-72.vercel.app/images/properties/2659248036.jpg",
-    "post_id": "1793848506979"
+    "post_id": "1793848506979",
+    "status": "거래완료",
+    "sold_at": "2026-12-10"
   },
   {
     "id": "1793848529813",
