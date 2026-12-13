@@ -810,7 +810,9 @@
     "price": "보증금 3,000만원 / 월세 170만원",
     "area_floor": "89㎡ / 1층 ",
     "image_url": "https://landing-page-six-virid-72.vercel.app/images/properties/2659877867.jpg",
-    "post_id": "1795428904652"
+    "post_id": "1795428904652",
+    "status": "거래완료",
+    "sold_at": "2026-12-13"
   },
   {
     "id": "1795432512637",
