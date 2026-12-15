@@ -823,7 +823,9 @@
     "price": "보증금 5,000만원 / 월세 350만원",
     "area_floor": "205.81㎡ / 1층 ",
     "image_url": "https://landing-page-six-virid-72.vercel.app/images/properties/2660329375.jpg",
-    "post_id": "1795432505708"
+    "post_id": "1795432505708",
+    "status": "거래완료",
+    "sold_at": "2026-12-15"
   },
   {
     "id": "1795493710563",
