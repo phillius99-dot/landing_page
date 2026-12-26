@@ -15,10 +15,24 @@
       "includeFiles": "data/{posts,properties}.json"
     },
     "api/properties.js": {
-      "includeFiles": "{data/properties.json,lib/properties-page.tpl}"
+      "includeFiles": "{data/{posts,properties}.json,lib/*.tpl}"
+    },
+    "api/home.js": {
+      "includeFiles": "{data/{posts,properties}.json,lib/*.tpl}"
+    },
+    "api/news-list.js": {
+      "includeFiles": "{data/posts.json,lib/*.tpl}"
     }
   },
   "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/home"
+    },
+    {
+      "source": "/news",
+      "destination": "/api/news-list"
+    },
     {
       "source": "/news/:id",
       "destination": "/api/post?id=:id"
@@ -56,6 +70,16 @@
     {
       "source": "/properties.html",
       "destination": "/properties",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/news.html",
+      "destination": "/news",
       "permanent": true
     }
   ],

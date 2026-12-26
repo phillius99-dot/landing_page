@@ -3,60 +3,24 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>하남 미사 상가·아파트 부동산 | 왕가부동산 공인중개사 신득주</title>
-<meta name="description" content="하남 미사강변도시 상가·아파트 전문 공인중개사 신득주. 15년 경력, 철저한 권리분석과 정직한 매물 정보로 미사역 인근 부동산 거래를 안내합니다. 010-3366-7187"/>
+<title>하남 미사 상가전문 왕가부동산 신소장 | 미사 상가임대·사무실</title>
+<meta name="description" content="하남 미사 상가전문 왕가부동산공인중개사사무소 신소장(신득주 대표). 미사역·미사강변도시 상가임대, 사무실 임대, 오피스텔·아파트 매물과 시세를 안내합니다. 경력 15년 ☎ 010-3366-7187"/>
 <meta name="keywords" content="하남미사 부동산, 미사강변도시 상가, 미사역 부동산, 하남 공인중개사, 미사 아파트 매매, 미사 상가 매매, 왕가부동산"/>
 <meta name="author" content="왕가부동산공인중개사사무소"/>
 <meta name="robots" content="index, follow"/>
 <link href="https://landing-page-six-virid-72.vercel.app/" rel="canonical"/>
 <meta content="ko_KR" property="og:locale"/>
 <meta content="website" property="og:type"/>
-<meta content="왕가부동산 - 하남 미사 신뢰받는 공인중개사 신득주" property="og:title"/>
-<meta content="미사강변도시 상가·아파트 전문. 철저한 권리분석과 정직한 중개로 소중한 자산을 지킵니다." property="og:description"/>
+<meta content="하남 미사 상가전문 왕가부동산 신소장 | 미사 상가임대·사무실" property="og:title"/>
+<meta content="하남 미사 상가전문 왕가부동산공인중개사사무소 신소장(신득주 대표). 미사역·미사강변도시 상가임대, 사무실 임대, 오피스텔·아파트 매물과 시세를 안내합니다. 경력 15년 ☎ 010-3366-7187" property="og:description"/>
 <meta content="https://landing-page-six-virid-72.vercel.app/agent.jpg" property="og:image"/>
 <meta content="https://landing-page-six-virid-72.vercel.app/" property="og:url"/>
 <meta content="왕가부동산" property="og:site_name"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="왕가부동산 - 하남 미사 신뢰받는 공인중개사 신득주" name="twitter:title"/>
-<meta content="미사강변도시 상가·아파트 전문. 철저한 권리분석과 정직한 중개로 소중한 자산을 지킵니다." name="twitter:description"/>
+<meta content="하남 미사 상가전문 왕가부동산 신소장 | 미사 상가임대·사무실" name="twitter:title"/>
+<meta content="하남 미사 상가전문 왕가부동산공인중개사사무소 신소장(신득주 대표). 미사역·미사강변도시 상가임대, 사무실 임대, 오피스텔·아파트 매물과 시세를 안내합니다. 경력 15년 ☎ 010-3366-7187" name="twitter:description"/>
 <meta content="https://landing-page-six-virid-72.vercel.app/agent.jpg" name="twitter:image"/>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "RealEstateAgent",
-      "@id": "https://landing-page-six-virid-72.vercel.app/#agent",
-      "name": "왕가부동산공인중개사사무소",
-      "alternateName": ["왕가부동산", "왕가부동산 신소장"],
-      "image": "https://landing-page-six-virid-72.vercel.app/agent.jpg",
-      "telephone": "010-3366-7187",
-      "faxNumber": "0504-288-7187",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "미사강변중앙로 180, 1층 1057호 (망월동 1099-1, 힐스테이트 미사역 그랑파사쥬)",
-        "addressLocality": "하남시",
-        "addressRegion": "경기도",
-        "addressCountry": "KR"
-      },
-      "areaServed": ["하남 미사강변도시", "경기도 하남시"],
-      "url": "https://landing-page-six-virid-72.vercel.app/",
-      "sameAs": ["https://blog.naver.com/phillius9"],
-      "founder": { "@id": "https://landing-page-six-virid-72.vercel.app/#shin" }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://landing-page-six-virid-72.vercel.app/#shin",
-      "name": "신득주",
-      "alternateName": "신소장",
-      "jobTitle": "대표 공인중개사",
-      "worksFor": { "@id": "https://landing-page-six-virid-72.vercel.app/#agent" },
-      "knowsAbout": ["하남 미사강변도시 아파트", "미사 오피스텔 월세", "미사 상가 임대·매매", "하남 법원경매"],
-      "sameAs": ["https://blog.naver.com/phillius9"]
-    }
-  ]
-}
-</script>
+<script type="application/ld+json">{{LD}}</script>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"/>
@@ -180,15 +144,15 @@
 <div class="max-w-7xl mx-auto px-lg flex justify-between items-center h-16">
 <div class="text-headline-section font-headline-section font-bold text-primary flex items-center"><img src="/logo.png" alt="왕가부동산 로고" width="40" height="40" style="width:40px;height:40px;margin-right:8px;flex:none"/>왕가부동산</div>
 <nav class="hidden md:flex gap-xl items-center">
-<a class="text-primary border-b-2 border-primary font-bold pb-1 font-headline-section text-headline-section text-[16px]" href="index.html">홈</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="properties.html">추천 매물</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="news.html">부동산 뉴스</a>
+<a class="text-primary border-b-2 border-primary font-bold pb-1 font-headline-section text-headline-section text-[16px]" href="/">홈</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="/properties">추천 매물</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="/news">부동산 뉴스</a>
 <a class="text-primary hover:opacity-80 transition-opacity font-bold font-headline-section text-headline-section text-[16px]" href="/sell">매물접수</a>
 <a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="/sise">단지 시세</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="#">상담 문의</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="/contact">상담 문의</a>
 </nav>
 <div class="flex items-center gap-md">
-<button class="bg-primary-container text-on-primary-container px-base py-sm rounded-lg font-bold hover:opacity-90 transition-opacity">
+<button class="bg-primary-container text-on-primary-container px-base py-sm rounded-lg font-bold hover:opacity-90 transition-opacity" onclick="location.href='tel:010-3366-7187'">
                     전화 연결
                 </button>
 </div>
@@ -208,10 +172,10 @@
 '<span class="text-2xl sm:text-3xl font-extrabold text-primary-container">왕</span>처럼 귀하게, <span class="text-2xl sm:text-3xl font-extrabold text-primary-container">가</span>족처럼 진심으로' 중개하는 <span class="font-extrabold">왕가부동산</span>입니다
 </p>
 </div>
-<h1 class="font-display-hero text-display-hero font-bold mb-md leading-tight">하남 미사의 신뢰받는 파트너,<br/><span class="text-primary-container">공인중개사 신득주</span></h1>
+<h1 class="font-display-hero text-display-hero font-bold mb-md leading-tight">하남 미사 상가전문<br/><span class="text-primary-container">왕가부동산 신소장</span></h1>
 <p class="text-base sm:text-lg opacity-90 mb-xl font-body-main">
-                        철저한 시장 분석과 정직한 중개로 당신의 소중한 자산을 지킵니다.<br/>
-                        미사 강변도시의 모든 매물을 한눈에 확인하세요.
+                        미사역·미사강변도시 상가임대와 사무실, 미사 신도시 초기부터 현장을 지켜 온 신소장이 안내합니다.<br/>
+                        오피스텔·아파트 매매와 임대도 함께 상담해 드립니다.
                     </p>
 <div class="flex flex-wrap gap-md">
 <div class="flex items-center gap-xs bg-white/20 backdrop-blur-md px-md py-sm rounded-full border border-white/30">
@@ -258,15 +222,15 @@
 <section class="py-section max-w-7xl mx-auto px-lg">
 <div class="flex flex-col sm:flex-row justify-between sm:items-end gap-md mb-xl">
 <div>
-<h2 class="font-headline-section text-headline-section font-bold text-ink mb-xs">이번 주 추천 매물</h2>
+<h2 class="font-headline-section text-headline-section font-bold text-ink mb-xs">하남 미사 상가임대 추천 매물</h2>
 <p class="text-muted">공인중개사가 직접 검증한 미사 지역 최상급 매물</p>
 </div>
-<a class="text-primary font-bold flex items-center gap-xs hover:underline" href="properties.html">
+<a class="text-primary font-bold flex items-center gap-xs hover:underline" href="/properties">
                     전체 보기 <span class="material-symbols-outlined">arrow_forward</span>
 </a>
 </div>
 <div id="featured-properties-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg">
-<p class="text-muted col-span-full">불러오는 중...</p>
+{{CARDS}}
 </div>
 </section>
 <section class="bg-surface-container-low py-section">
@@ -339,11 +303,11 @@
 <h2 class="font-headline-section text-headline-section font-bold text-ink mb-xs">최신 소식</h2>
 <p class="text-muted">왕가부동산이 전하는 미사 지역 최신 부동산 뉴스</p>
 </div>
-<a class="text-primary font-bold flex items-center gap-xs hover:underline" href="news.html">
+<a class="text-primary font-bold flex items-center gap-xs hover:underline" href="/news">
                     전체 게시글 보기 <span class="material-symbols-outlined">arrow_forward</span>
 </a>
 </div>
-<div id="board-preview" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-lg"></div>
+<div id="board-preview" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-lg">{{NEWS}}</div>
 </section>
 <section class="max-w-7xl mx-auto px-lg pb-section">
 <div class="bg-ink text-white rounded-2xl p-xl flex flex-col justify-center relative overflow-hidden">
@@ -361,35 +325,31 @@
 <div class="mb-xl md:mb-0">
 <div class="font-headline-section text-headline-section font-bold text-on-surface mb-md">왕가부동산공인중개사사무소</div>
 <p class="text-muted text-sm leading-relaxed max-w-sm mb-lg">경기도 하남시 미사강변중앙로 180, 1층 1057호 (망월동 1099-1, 힐스테이트 미사역 그랑파사쥬 11-1BL)<br/>대표: 신득주 | 등록번호: 41450-2024-00036호<br/>T. 010-3366-7187 | F. 0504-288-7187</p>
-<div class="flex gap-md">
-<a class="w-11 h-11 bg-on-surface/5 rounded-full flex items-center justify-center text-on-surface hover:bg-primary hover:text-white transition-colors" href="#">
-<span class="material-symbols-outlined text-[18px]">chat</span>
-</a>
-<a class="w-11 h-11 bg-on-surface/5 rounded-full flex items-center justify-center text-on-surface hover:bg-primary hover:text-white transition-colors" href="#">
-<span class="material-symbols-outlined text-[18px]">mail</span>
-</a>
+<p class="text-muted text-sm mb-sm">미사 상가전문 왕가부동산 신소장 공식 채널</p>
+<div class="flex flex-wrap gap-md">
+{{CHANNELS}}
 </div>
 </div>
 <div class="flex flex-col md:items-end gap-md">
 <div class="flex flex-wrap gap-md mb-md">
 <a class="text-muted hover:text-ink hover:underline font-body-main text-body-main" href="#">이용약관</a>
-<a class="text-muted hover:text-ink hover:underline font-body-main text-body-main font-bold" href="#">개인정보처리방침</a>
-<a class="text-muted hover:text-ink hover:underline font-body-main text-body-main" href="admin.html" id="agent-login-btn">Agent Login</a>
+<a class="text-muted hover:text-ink hover:underline font-body-main text-body-main font-bold" href="/privacy">개인정보처리방침</a>
+<a class="text-muted hover:text-ink hover:underline font-body-main text-body-main" href="/admin" id="agent-login-btn">Agent Login</a>
 </div>
 <p class="text-muted text-sm">© 2019 왕가부동산공인중개사사무소. All rights reserved.</p>
 </div>
 </div>
 </footer>
 <nav class="fixed bottom-0 w-full z-50 bg-surface shadow-[0_-1px_3px_0_rgba(0,0,0,0.16)] flex justify-around items-center px-base py-sm md:hidden">
-<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-xs min-w-[44px] min-h-[44px]" href="index.html">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-xs min-w-[44px] min-h-[44px]" href="/">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
 <span class="text-[10px] mt-xs">홈</span>
 </a>
-<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="properties.html">
+<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="/properties">
 <span class="material-symbols-outlined">star</span>
 <span class="text-[10px] mt-xs">추천</span>
 </a>
-<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="news.html">
+<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="/news">
 <span class="material-symbols-outlined">newspaper</span>
 <span class="text-[10px] mt-xs">뉴스</span>
 </a>
@@ -406,77 +366,5 @@
 <span class="text-[10px] mt-xs">문의</span>
 </a>
 </nav>
-<script src="db.js"></script>
-<script>
-(async function renderFeaturedProperties() {
-  const container = document.getElementById('featured-properties-grid');
-  const tagColors = {
-    '매매': 'bg-ink/70',
-    '전세': 'bg-secondary',
-    '월세': 'bg-primary',
-    '급매': 'bg-error'
-  };
-  try {
-    const properties = await getProperties();
-    if (!properties.length) {
-      container.innerHTML = '<p class="text-muted col-span-full">등록된 매물이 없습니다.</p>';
-      return;
-    }
-    const latest = properties.slice(0, 8);
-    container.innerHTML = latest.map(function (p) {
-      const tagClass = tagColors[p.trade_type] || 'bg-ink/70';
-      const cardInner =
-        '<div class="h-48 relative overflow-hidden">' +
-          '<img class="w-full h-full object-cover' + (p.status === '거래완료' ? ' grayscale opacity-60' : '') + '" alt="' + escapeHtml(p.title || '') + '" src="' + escapeHtml(p.image_url || '') + '">' +
-        (p.status === '거래완료' ? '<div class="absolute inset-0 flex items-center justify-center"><span class="bg-ink/80 text-white font-extrabold text-xl px-lg py-sm rounded-lg tracking-wider">거래완료</span></div>' : '') +
-          '<div class="absolute top-md left-md ' + tagClass + ' text-white px-sm py-xs text-xs rounded font-bold backdrop-blur-sm">' + escapeHtml(p.trade_type || '') + '</div>' +
-        '</div>' +
-        '<div class="p-md">' +
-          '<h3 class="font-bold text-lg mb-xs truncate ' + (p.status === '거래완료' ? 'text-muted' : 'text-ink') + '">' + (p.status === '거래완료' ? '[거래완료] ' : '') + escapeHtml(p.title || '') + '</h3>' +
-          '<p class="text-muted text-sm mb-md flex items-center gap-xs">' +
-            '<span class="material-symbols-outlined text-sm">location_on</span> ' + escapeHtml(p.address || '') +
-          '</p>' +
-          '<div class="flex justify-between items-center border-t border-divider pt-md">' +
-            '<span class="text-ink font-extrabold text-xl">' + escapeHtml(p.price || '') + '</span>' +
-            '<span class="text-muted text-xs">' + escapeHtml(p.area_floor || '') + '</span>' +
-          '</div>' +
-        '</div>';
-      const cardClass = 'bg-white rounded-xl shadow-[0_1px_3px_0_rgba(0,0,0,0.16)] overflow-hidden transition-transform hover:-translate-y-2';
-      if (p.post_id) {
-        return '<a href="/news/' + encodeURIComponent(p.post_id) + '" class="' + cardClass + ' block">' + cardInner + '</a>';
-      }
-      return '<div class="' + cardClass + '">' + cardInner + '</div>';
-    }).join('');
-  } catch (e) {
-    container.innerHTML = '<p class="text-muted col-span-full">매물을 불러오지 못했습니다.</p>';
-  }
-})();
-
-(async function renderBoardPreview() {
-  const section = document.getElementById('board-preview-section');
-  const container = document.getElementById('board-preview');
-  try {
-    const posts = await getPosts();
-    if (!posts.length) {
-      section.style.display = 'none';
-      return;
-    }
-    const latest = posts.slice(0, 3);
-    container.innerHTML = latest.map(function (post) {
-      const summary = markdownToText(post.content || '').slice(0, 60);
-      return '<a href="/news/' + encodeURIComponent(post.id) + '" class="block bg-white rounded-xl shadow-[0_1px_3px_0_rgba(0,0,0,0.16)] overflow-hidden transition-transform hover:-translate-y-2 p-md">' +
-        '<span class="inline-block bg-primary-tint text-primary text-xs font-bold px-sm py-xs rounded mb-sm">' + escapeHtml(post.category || '') + '</span>' +
-        '<h3 class="font-bold text-ink text-lg mb-xs">' + escapeHtml(post.title || '') + '</h3>' +
-        '<p class="text-muted text-sm mb-md">' + escapeHtml(summary) + (summary.length >= 60 ? '...' : '') + '</p>' +
-        '<span class="text-muted text-xs">' + escapeHtml(post.date || '') + '</span>' +
-        '</a>';
-    }).join('');
-  } catch (e) {
-    section.style.display = 'none';
-  }
-})();
-
-</script>
 </body>
 </html>
-

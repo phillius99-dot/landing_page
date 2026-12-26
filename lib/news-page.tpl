@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>미사 부동산 소식 | 왕가부동산</title>
+<title>하남 미사 부동산 소식·상가 시세 | 왕가부동산</title>
 <meta name="description" content="하남 미사강변도시 법원경매 낙찰 현황, 급매 매물, 시세 동향 등 왕가부동산이 전하는 최신 부동산 뉴스 게시판입니다."/>
 <link rel="canonical" href="https://landing-page-six-virid-72.vercel.app/news"/>
 <meta property="og:type" content="website"/>
@@ -136,14 +136,14 @@
 <div class="max-w-7xl mx-auto px-lg flex justify-between items-center h-16">
 <div class="text-headline-section font-headline-section font-bold text-primary flex items-center"><img src="/logo.png" alt="왕가부동산 로고" width="40" height="40" style="width:40px;height:40px;margin-right:8px;flex:none"/>왕가부동산</div>
 <nav class="hidden md:flex space-x-lg h-full items-center">
-<a class="text-on-surface-variant hover:text-primary transition-colors font-body-main" href="index.html">홈</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-body-main" href="properties.html">추천 매물</a>
-<a class="text-primary border-b-2 border-primary font-bold pb-1 font-body-main" href="news.html">부동산 뉴스</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-body-main" href="#">미사 소식</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-body-main" href="#">상담 문의</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-main" href="/">홈</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-main" href="/properties">추천 매물</a>
+<a class="text-primary border-b-2 border-primary font-bold pb-1 font-body-main" href="/news">부동산 뉴스</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-main" href="/sise">미사 시세</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-main" href="/contact">상담 문의</a>
 </nav>
 <div class="flex items-center space-x-md">
-<button class="bg-primary-container text-on-primary-fixed px-md py-sm rounded-lg font-button-lg text-sm">전화 연결</button>
+<button class="bg-primary-container text-on-primary-fixed px-md py-sm rounded-lg font-button-lg text-sm" onclick="location.href='tel:010-3366-7187'">전화 연결</button>
 </div>
 </div>
 </header>
@@ -152,11 +152,14 @@
 <div class="flex-1 min-w-0">
 <h1 class="font-display-hero text-display-hero text-ink mb-md">미사 부동산 소식</h1>
 <p class="mb-xl text-sm"><a href="/tips" class="text-primary font-bold underline">부동산 상식 모음</a> · <a href="/auction" class="text-primary font-bold underline">하남시 법원경매 낙찰 모음</a></p>
-<div class="flex border-b border-divider mb-lg overflow-x-auto whitespace-nowrap" id="tab-list"></div>
+<div class="flex border-b border-divider mb-lg overflow-x-auto whitespace-nowrap" id="tab-list">{{TABS}}</div>
 <div class="mb-lg">
 <input id="search-input" type="text" placeholder="검색어를 입력하세요" class="w-full px-md py-sm rounded-lg border border-divider focus:outline-none focus:ring-2 focus:ring-primary text-sm" style="min-height:44px;">
 </div>
-<div id="news-list" class="bg-canvas rounded-xl shadow-sm overflow-hidden border border-divider/20"></div>
+<div id="news-list" class="bg-canvas rounded-xl shadow-sm overflow-hidden border border-divider/20">
+{{ITEMS}}
+<div id="news-empty" class="p-xl text-center text-muted" style="display:none">등록된 게시글이 없습니다.</div>
+</div>
 </div>
 <aside class="w-full lg:w-80 shrink-0">
 <div class="sticky top-24 space-y-lg">
@@ -196,18 +199,18 @@
 <div class="flex flex-col md:items-end space-y-md">
 <nav class="flex space-x-lg">
 <a class="text-muted hover:text-ink transition-all font-body-main text-sm underline" href="#">이용약관</a>
-<a class="text-muted hover:text-ink transition-all font-body-main text-sm font-bold" href="#">개인정보처리방침</a>
-<a class="text-muted hover:text-ink transition-all font-body-main text-sm underline" href="admin.html" id="agent-login-btn">Agent Login</a>
+<a class="text-muted hover:text-ink transition-all font-body-main text-sm font-bold" href="/privacy">개인정보처리방침</a>
+<a class="text-muted hover:text-ink transition-all font-body-main text-sm underline" href="/admin" id="agent-login-btn">Agent Login</a>
 </nav>
 </div>
 </div>
 </footer>
 <nav class="fixed bottom-0 w-full z-50 bg-surface shadow-[0_-1px_3px_0_rgba(0,0,0,0.16)] flex justify-around items-center px-base py-sm md:hidden">
-<a href="index.html" class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-transform">
+<a href="/" class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-transform">
 <span class="material-symbols-outlined">home</span>
 <span class="font-label-muted text-label-muted mt-1">홈</span>
 </a>
-<a href="news.html" class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-transform">
+<a href="/news" class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-transform">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">newspaper</span>
 <span class="font-label-muted text-label-muted mt-1">뉴스</span>
 </a>
@@ -216,72 +219,35 @@
 <span class="font-label-muted text-label-muted mt-1">문의</span>
 </a>
 </nav>
-<script src="db.js"></script>
 <script>
-let _allPosts = [];
-let _activeCategory = '전체';
-
-function renderTabs(categories) {
-  const tabList = document.getElementById('tab-list');
-  const cats = ['전체'].concat(categories);
-  tabList.innerHTML = cats.map(function (cat) {
-    const cls = cat === _activeCategory ? 'active-tab' : 'text-muted hover:text-ink transition-all';
-    return '<button class="' + cls + ' px-md py-sm font-body-main" data-category="' + escapeHtml(cat) + '" style="min-height:44px;">' + escapeHtml(cat) + '</button>';
-  }).join('');
-  tabList.querySelectorAll('button').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      _activeCategory = btn.getAttribute('data-category');
-      renderTabs(categories);
-      applyFilters();
+(function () {
+  var tabs = document.getElementById('tab-list');
+  var input = document.getElementById('search-input');
+  var items = Array.from(document.querySelectorAll('#news-list > a'));
+  var active = '전체';
+  function apply() {
+    var key = input.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (a) {
+      var cat = a.getAttribute('data-category');
+      var text = (a.querySelector('h2').textContent + ' ' + cat).toLowerCase();
+      var ok = (active === '전체' || cat === active) && (!key || text.indexOf(key) >= 0);
+      a.style.display = ok ? '' : 'none';
+      if (ok) shown++;
     });
+    document.getElementById('news-empty').style.display = shown ? 'none' : '';
+  }
+  tabs.addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-category]');
+    if (!btn) return;
+    active = btn.getAttribute('data-category');
+    tabs.querySelectorAll('button').forEach(function (b) {
+      b.classList.toggle('active-tab', b === btn);
+      b.classList.toggle('text-muted', b !== btn);
+    });
+    apply();
   });
-}
-
-function applyFilters() {
-  const keyword = document.getElementById('search-input').value.trim().toLowerCase();
-  let filtered = _allPosts;
-  if (_activeCategory !== '전체') {
-    filtered = filtered.filter(function (p) { return p.category === _activeCategory; });
-  }
-  if (keyword) {
-    filtered = filtered.filter(function (p) {
-      return (p.title || '').toLowerCase().includes(keyword) || (p.category || '').toLowerCase().includes(keyword);
-    });
-  }
-  renderList(filtered);
-}
-
-function renderList(posts) {
-  const list = document.getElementById('news-list');
-  if (!posts.length) {
-    list.innerHTML = '<div class="p-xl text-center text-muted">등록된 게시글이 없습니다.</div>';
-    return;
-  }
-  list.innerHTML = posts.map(function (post) {
-    const summary = markdownToText(post.content || '').slice(0, 100);
-    return '<a href="/news/' + encodeURIComponent(post.id) + '" class="group block p-lg border-b border-divider hover:bg-surface transition-all cursor-pointer">' +
-      '<div class="flex justify-between items-start mb-xs gap-md">' +
-      '<span class="text-primary font-bold text-xs uppercase tracking-wider">' + escapeHtml(post.category || '') + '</span>' +
-      '<span class="font-label-muted text-label-muted text-muted shrink-0">' + escapeHtml(post.date || '') + '</span>' +
-      '</div>' +
-      '<h2 class="font-headline-section text-ink group-hover:text-primary transition-colors mb-sm">' + escapeHtml(post.title || '') + '</h2>' +
-      '<p class="font-body-main text-muted line-clamp-2">' + escapeHtml(summary) + (summary.length >= 100 ? '...' : '') + '</p>' +
-      '</a>';
-  }).join('');
-}
-
-(async function init() {
-  const list = document.getElementById('news-list');
-  try {
-    _allPosts = await getPosts();
-  } catch (e) {
-    list.innerHTML = '<div class="p-xl text-center text-error">게시글을 불러오지 못했습니다: ' + escapeHtml(e.message) + '</div>';
-    return;
-  }
-  const categories = Array.from(new Set(_allPosts.map(function (p) { return p.category; }).filter(Boolean)));
-  renderTabs(categories);
-  renderList(_allPosts);
-  document.getElementById('search-input').addEventListener('input', applyFilters);
+  input.addEventListener('input', apply);
 })();
 </script>
 </body>

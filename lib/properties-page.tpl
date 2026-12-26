@@ -159,13 +159,14 @@
 <div class="flex flex-col sm:flex-row justify-between sm:items-end gap-md mb-xl">
 <div>
 <h1 class="font-display-hero text-display-hero font-bold text-ink mb-xs">하남 미사 상가임대 · 사무실 매물</h1>
-<p class="text-muted">공인중개사가 직접 검증한 미사 지역 매물을 모두 확인하세요</p>
+<p class="text-muted">미사 상가전문 왕가부동산 신소장이 미사역·미사강변도시 상가임대와 사무실 자리를 안내합니다. 층·면적·월세를 비교해 보고 편하게 전화 주세요.</p>
 </div>
 </div>
 <div class="flex flex-wrap gap-sm mb-xl" id="filter-tabs">{{TABS}}</div>
 <div id="properties-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg">
 {{CARDS}}
 </div>
+{{GUIDE}}
 </main>
 <footer class="w-full mt-xxl bg-surface-container-highest pb-24 md:pb-0">
 <div class="max-w-7xl mx-auto px-lg py-xl flex flex-col md:flex-row justify-between items-start md:items-center">
