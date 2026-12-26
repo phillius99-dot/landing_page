@@ -3,16 +3,18 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>추천 매물 | 왕가부동산</title>
-<meta name="description" content="하남 미사강변도시 상가·아파트 추천 매물을 한눈에 확인하세요. 공인중개사 신득주가 직접 검증한 매물 정보를 제공합니다."/>
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}"/>
 <meta name="robots" content="index, follow"/>
 <link href="https://landing-page-six-virid-72.vercel.app/properties" rel="canonical"/>
 <meta content="ko_KR" property="og:locale"/>
 <meta content="website" property="og:type"/>
-<meta content="추천 매물 | 왕가부동산" property="og:title"/>
-<meta content="하남 미사강변도시 상가·아파트 추천 매물을 한눈에 확인하세요." property="og:description"/>
+<meta content="{{TITLE}}" property="og:title"/>
+<meta content="{{DESC}}" property="og:description"/>
+<meta content="{{IMAGE}}" property="og:image"/>
 <meta content="https://landing-page-six-virid-72.vercel.app/properties" property="og:url"/>
 <meta content="왕가부동산" property="og:site_name"/>
+<script type="application/ld+json">{{LD}}</script>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"/>
@@ -140,11 +142,11 @@
 <div class="max-w-7xl mx-auto px-lg flex justify-between items-center h-16">
 <div class="text-headline-section font-headline-section font-bold text-primary flex items-center"><img src="/logo.png" alt="왕가부동산 로고" width="40" height="40" style="width:40px;height:40px;margin-right:8px;flex:none"/>왕가부동산</div>
 <nav class="hidden md:flex gap-xl items-center">
-<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="index.html">홈</a>
-<a class="text-primary border-b-2 border-primary font-bold pb-1 font-headline-section text-headline-section text-[16px]" href="properties.html">추천 매물</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="news.html">부동산 뉴스</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="#">미사 소식</a>
-<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="#">상담 문의</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="/">홈</a>
+<a class="text-primary border-b-2 border-primary font-bold pb-1 font-headline-section text-headline-section text-[16px]" href="/properties">추천 매물</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="/news">부동산 뉴스</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="/sise">미사 시세</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-headline-section text-headline-section text-[16px]" href="/contact">상담 문의</a>
 </nav>
 <div class="flex items-center gap-md">
 <button class="bg-primary-container text-on-primary-container px-base py-sm rounded-lg font-bold hover:opacity-90 transition-opacity" onclick="location.href='tel:010-3366-7187'">
@@ -156,13 +158,13 @@
 <main class="max-w-7xl mx-auto px-lg py-section pb-28 md:pb-section">
 <div class="flex flex-col sm:flex-row justify-between sm:items-end gap-md mb-xl">
 <div>
-<h1 class="font-display-hero text-display-hero font-bold text-ink mb-xs">추천 매물</h1>
+<h1 class="font-display-hero text-display-hero font-bold text-ink mb-xs">하남 미사 상가임대 · 사무실 매물</h1>
 <p class="text-muted">공인중개사가 직접 검증한 미사 지역 매물을 모두 확인하세요</p>
 </div>
 </div>
-<div class="flex flex-wrap gap-sm mb-xl" id="filter-tabs"></div>
+<div class="flex flex-wrap gap-sm mb-xl" id="filter-tabs">{{TABS}}</div>
 <div id="properties-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg">
-<p class="text-muted col-span-full">불러오는 중...</p>
+{{CARDS}}
 </div>
 </main>
 <footer class="w-full mt-xxl bg-surface-container-highest pb-24 md:pb-0">
@@ -176,117 +178,49 @@
 <div class="flex flex-col md:items-end gap-md">
 <div class="flex flex-wrap gap-md mb-md">
 <a class="text-muted hover:text-ink hover:underline font-body-main text-body-main" href="#">이용약관</a>
-<a class="text-muted hover:text-ink hover:underline font-body-main text-body-main font-bold" href="#">개인정보처리방침</a>
-<a class="text-muted hover:text-ink hover:underline font-body-main text-body-main" href="admin.html" id="agent-login-btn">Agent Login</a>
+<a class="text-muted hover:text-ink hover:underline font-body-main text-body-main font-bold" href="/privacy">개인정보처리방침</a>
+<a class="text-muted hover:text-ink hover:underline font-body-main text-body-main" href="/admin" id="agent-login-btn">Agent Login</a>
 </div>
 </div>
 </div>
 </footer>
 <nav class="fixed bottom-0 w-full z-50 bg-surface shadow-[0_-1px_3px_0_rgba(0,0,0,0.16)] flex justify-around items-center px-base py-sm md:hidden">
-<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="index.html">
+<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="/">
 <span class="material-symbols-outlined">home</span>
 <span class="text-[10px] mt-xs">홈</span>
 </a>
-<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-xs min-w-[44px] min-h-[44px]" href="properties.html">
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-xs min-w-[44px] min-h-[44px]" href="/properties">
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
 <span class="text-[10px] mt-xs">추천</span>
 </a>
-<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="news.html">
+<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="/news">
 <span class="material-symbols-outlined">newspaper</span>
 <span class="text-[10px] mt-xs">뉴스</span>
 </a>
-<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="#">
+<a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="/sise">
 <span class="material-symbols-outlined">location_city</span>
-<span class="text-[10px] mt-xs">미사</span>
+<span class="text-[10px] mt-xs">시세</span>
 </a>
 <a class="flex flex-col items-center justify-center text-muted p-xs min-w-[44px] min-h-[44px] active:bg-surface-container-high transition-colors" href="tel:010-3366-7187">
 <span class="material-symbols-outlined">call</span>
 <span class="text-[10px] mt-xs">문의</span>
 </a>
 </nav>
-<script src="db.js"></script>
 <script>
-let _allProperties = [];
-let _activeType = '전체';
-
-const tagColors = {
-  '매매': 'bg-ink/70',
-  '전세': 'bg-secondary',
-  '월세': 'bg-primary',
-  '급매': 'bg-error'
-};
-
-function renderFilterTabs(types) {
-  const wrap = document.getElementById('filter-tabs');
-  const all = ['전체'].concat(types);
-  wrap.innerHTML = all.map(function (t) {
-    const cls = t === _activeType
-      ? 'active-filter'
-      : 'bg-white text-muted hover:text-ink border border-divider';
-    return '<button class="' + cls + ' px-base py-sm rounded-full font-bold text-sm transition-colors" data-type="' + escapeHtml(t) + '" style="min-height:40px;">' + escapeHtml(t) + '</button>';
-  }).join('');
-  wrap.querySelectorAll('button').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      _activeType = btn.getAttribute('data-type');
-      renderFilterTabs(types);
-      renderGrid();
-    });
+// 매물 카드는 서버(api/properties.js)가 HTML 로 완성해 내려주고, 여기서는 거래유형 필터만 처리합니다.
+document.getElementById('filter-tabs').addEventListener('click', function (e) {
+  var btn = e.target.closest('button[data-type]');
+  if (!btn) return;
+  var type = btn.getAttribute('data-type');
+  this.querySelectorAll('button').forEach(function (b) {
+    var on = b === btn;
+    b.classList.toggle('active-filter', on);
+    ['bg-white', 'text-muted', 'border', 'border-divider'].forEach(function (c) { b.classList.toggle(c, !on); });
   });
-}
-
-function renderGrid() {
-  const container = document.getElementById('properties-grid');
-  const filtered = _activeType === '전체'
-    ? _allProperties
-    : _allProperties.filter(function (p) { return p.trade_type === _activeType; });
-
-  if (!filtered.length) {
-    container.innerHTML = '<p class="text-muted col-span-full">해당 조건의 매물이 없습니다.</p>';
-    return;
-  }
-
-  container.innerHTML = filtered.map(function (p) {
-    const tagClass = tagColors[p.trade_type] || 'bg-ink/70';
-    const cardInner =
-      '<div class="h-48 relative overflow-hidden">' +
-        '<img class="w-full h-full object-cover' + (p.status === '거래완료' ? ' grayscale opacity-60' : '') + '" alt="' + escapeHtml(p.title || '') + '" src="' + escapeHtml(p.image_url || '') + '">' +
-        (p.status === '거래완료' ? '<div class="absolute inset-0 flex items-center justify-center"><span class="bg-ink/80 text-white font-extrabold text-xl px-lg py-sm rounded-lg tracking-wider">거래완료</span></div>' : '') +
-        '<div class="absolute top-md left-md ' + tagClass + ' text-white px-sm py-xs text-xs rounded font-bold backdrop-blur-sm">' + escapeHtml(p.trade_type || '') + '</div>' +
-      '</div>' +
-      '<div class="p-md">' +
-        '<h3 class="font-bold text-lg mb-xs truncate ' + (p.status === '거래완료' ? 'text-muted' : 'text-ink') + '">' + (p.status === '거래완료' ? '[거래완료] ' : '') + escapeHtml(p.title || '') + '</h3>' +
-        '<p class="text-muted text-sm mb-md flex items-center gap-xs">' +
-          '<span class="material-symbols-outlined text-sm">location_on</span> ' + escapeHtml(p.address || '') +
-        '</p>' +
-        '<div class="flex justify-between items-center border-t border-divider pt-md">' +
-          '<span class="text-ink font-extrabold text-xl">' + escapeHtml(p.price || '') + '</span>' +
-          '<span class="text-muted text-xs">' + escapeHtml(p.area_floor || '') + '</span>' +
-        '</div>' +
-      '</div>';
-    const cardClass = 'bg-white rounded-xl shadow-[0_1px_3px_0_rgba(0,0,0,0.16)] overflow-hidden transition-transform hover:-translate-y-2';
-    if (p.post_id) {
-      return '<a href="/news/' + encodeURIComponent(p.post_id) + '" class="' + cardClass + ' block">' + cardInner + '</a>';
-    }
-    return '<div class="' + cardClass + '">' + cardInner + '</div>';
-  }).join('');
-}
-
-(async function init() {
-  const container = document.getElementById('properties-grid');
-  try {
-    _allProperties = await getProperties();
-  } catch (e) {
-    container.innerHTML = '<p class="text-muted col-span-full">매물을 불러오지 못했습니다: ' + escapeHtml(e.message) + '</p>';
-    return;
-  }
-  if (!_allProperties.length) {
-    container.innerHTML = '<p class="text-muted col-span-full">등록된 매물이 없습니다.</p>';
-    return;
-  }
-  const types = Array.from(new Set(_allProperties.map(function (p) { return p.trade_type; }).filter(Boolean)));
-  renderFilterTabs(types);
-  renderGrid();
-})();
+  document.querySelectorAll('#properties-grid > [data-type]').forEach(function (card) {
+    card.style.display = type === '전체' || card.getAttribute('data-type') === type ? '' : 'none';
+  });
+});
 </script>
 </body>
 </html>

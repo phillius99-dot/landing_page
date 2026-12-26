@@ -1,25 +1,61 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "regions": ["icn1"],
+  "regions": [
+    "icn1"
+  ],
   "functions": {
     "api/post.js": {
-      "includeFiles": "data/posts.json"
+      "includeFiles": "data/{posts,properties}.json"
     },
     "api/hub.js": {
       "includeFiles": "data/posts.json"
+    },
+    "api/sitemap.js": {
+      "includeFiles": "data/{posts,properties}.json"
+    },
+    "api/properties.js": {
+      "includeFiles": "{data/properties.json,lib/properties-page.tpl}"
     }
   },
   "rewrites": [
-    { "source": "/news/:id", "destination": "/api/post?id=:id" },
-    { "source": "/tips", "destination": "/api/hub?c=tips" },
-    { "source": "/auction", "destination": "/api/hub?c=auction" }
+    {
+      "source": "/news/:id",
+      "destination": "/api/post?id=:id"
+    },
+    {
+      "source": "/tips",
+      "destination": "/api/hub?c=tips"
+    },
+    {
+      "source": "/auction",
+      "destination": "/api/hub?c=auction"
+    },
+    {
+      "source": "/properties",
+      "destination": "/api/properties"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/sitemap"
+    }
   ],
   "redirects": [
     {
       "source": "/news-detail",
-      "has": [{ "type": "query", "key": "id", "value": "(?<id>\\d+)" }],
+      "has": [
+        {
+          "type": "query",
+          "key": "id",
+          "value": "(?<id>\\d+)"
+        }
+      ],
       "destination": "/news/:id",
+      "permanent": true
+    },
+    {
+      "source": "/properties.html",
+      "destination": "/properties",
       "permanent": true
     }
   ],

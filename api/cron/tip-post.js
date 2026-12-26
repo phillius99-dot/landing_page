@@ -1,11 +1,9 @@
 import { TIPS, buildTipContent, tipTitle } from "../../lib/tips.js";
-import { buildSitemap } from "../../lib/sitemap.js";
 
 const OWNER = "phillius99-dot";
 const REPO = "landing_page";
 const POSTS_PATH = "data/posts.json";
 const PROGRESS_PATH = "data/tip_progress.json";
-const SITEMAP_PATH = "sitemap.xml";
 
 function b64encode(str) {
   return Buffer.from(str, "utf-8").toString("base64");
@@ -107,20 +105,6 @@ export default async function handler(req, res) {
       progressSha,
       "chore: update tip progress"
     );
-
-    // 4) sitemap 갱신 (실패해도 게시 자체는 성공 처리)
-    try {
-      const { sha: sitemapSha } = await fetchFile(token, SITEMAP_PATH);
-      await writeFile(token, SITEMAP_PATH, buildSitemap(posts), sitemapSha, "chore: update sitemap.xml");
-    } catch (sitemapErr) {
-      res.status(200).json({
-        posted: true,
-        title: post.title,
-        tipIndex: idx,
-        sitemapWarning: String(sitemapErr && sitemapErr.message ? sitemapErr.message : sitemapErr),
-      });
-      return;
-    }
 
     res.status(200).json({ posted: true, title: post.title, tipIndex: idx });
   } catch (err) {

@@ -1,10 +1,8 @@
 import { collectWeeklyAuctionPost, isAlreadyPosted } from "../../lib/auction.js";
-import { buildSitemap } from "../../lib/sitemap.js";
 
 const OWNER = "phillius99-dot";
 const REPO = "landing_page";
 const POSTS_PATH = "data/posts.json";
-const SITEMAP_PATH = "sitemap.xml";
 
 function b64encode(str) {
   return Buffer.from(str, "utf-8").toString("base64");
@@ -81,20 +79,6 @@ export default async function handler(req, res) {
     const { caseNos, ...post } = draft;
     posts.push(post);
     await writeFile(token, POSTS_PATH, JSON.stringify(posts, null, 2), postsSha, `feat: add auction post "${post.title}"`);
-
-    try {
-      const { sha: sitemapSha } = await fetchFile(token, SITEMAP_PATH);
-      await writeFile(token, SITEMAP_PATH, buildSitemap(posts), sitemapSha, "chore: update sitemap.xml");
-    } catch (sitemapErr) {
-      // sitemap 갱신 실패는 게시 자체를 막을 이유가 없으므로 응답에만 남긴다.
-      res.status(200).json({
-        posted: true,
-        title: post.title,
-        count: caseNos.length,
-        sitemapWarning: String(sitemapErr && sitemapErr.message ? sitemapErr.message : sitemapErr),
-      });
-      return;
-    }
 
     res.status(200).json({ posted: true, title: post.title, count: caseNos.length });
   } catch (err) {

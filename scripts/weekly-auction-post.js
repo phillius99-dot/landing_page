@@ -44,9 +44,7 @@ function addAndCommit(draft) {
   fs.writeFileSync(POSTS_PATH, JSON.stringify(posts, null, 2));
   console.log(`포스트 추가됨: ${post.title} (${caseNos.length}건)`);
 
-  execFileSync("node", [path.join(__dirname, "generate-sitemap.js")], { cwd: rootDir, stdio: "inherit" });
-
-  git(["add", "data/posts.json", "sitemap.xml"]);
+  git(["add", "data/posts.json"]);
   git(["commit", "-m", `feat: add auction post "${post.title}"`]);
   return true;
 }
@@ -72,7 +70,7 @@ async function main() {
   }
 
   // 같은 시각에 도는 다른 자동화(매물/블로그 글)가 그 사이 GitHub에 커밋하면 push가
-  // 거부된다. posts.json·sitemap.xml은 rebase하면 충돌나기 쉬우므로, 내 커밋을 되돌리고
+  // 거부된다. posts.json은 rebase하면 충돌나기 쉬우므로, 내 커밋을 되돌리고
   // 최신 원격 기준으로 다시 추가해서 push한다.
   for (let attempt = 1; attempt <= PUSH_ATTEMPTS; attempt++) {
     if (attempt > 1) git(["pull", "--rebase"]);

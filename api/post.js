@@ -3,9 +3,9 @@
 import { bodyText, escapeHtml, renderMarkdown } from "../lib/markdown.js";
 import { SITE_URL, postUrl } from "../lib/sitemap.js";
 import {
-  AGENT_ID, AGENT_LD, PERSON_ID, PERSON_LD, authorBox, sellBanner, extractFaq, hubForCategory, renderShell, truncate,
+  AGENT_ID, AGENT_LD, OFFICE_PHONE, PERSON_ID, PERSON_LD, SITE_NAME, authorBox, sellBanner, extractFaq, hubForCategory, renderShell, truncate,
 } from "../lib/layout.js";
-import { byNewest, loadBundledPosts, loadLatestPosts } from "../lib/posts-data.js";
+import { byNewest, loadBundledPosts, loadBundledProperties, loadLatestPosts } from "../lib/posts-data.js";
 
 const DEFAULT_DESC = "왕가부동산공인중개사사무소가 전하는 하남 미사강변도시 부동산 뉴스입니다.";
 // 같은 카테고리 글을 먼저, 부족하면 다른 카테고리 최신 글로 채웁니다.
@@ -16,10 +16,25 @@ function pickRelated(post, posts) {
   return [...same, ...rest].slice(0, 6);
 }
 
-function renderPage(post, related) {
+// 매물 글이면 다른 매물을 먼저 보여줍니다 (같은 거래유형 최신순).
+function pickRelatedListings(property, properties, posts) {
+  const byId = new Map(posts.map((p) => [String(p.id), p]));
+  return properties
+    .filter((p) => p !== property && p.trade_type === property.trade_type && p.status !== "거래완료")
+    .map((p) => byId.get(String(p.post_id)))
+    .filter(Boolean)
+    .slice(0, 8);
+}
+
+function renderPage(post, related, property) {
   const title = `${post.title || "게시글"} | 왕가부동산`;
   // 하단 안내문(## 참고하세요)은 설명문에서 제외
-  const desc = truncate(bodyText(String(post.content || "").split("\n## 참고하세요")[0]), 150) || DEFAULT_DESC;
+  const bodyDesc = truncate(bodyText(String(post.content || "").split("\n## 참고하세요")[0]), 150) || DEFAULT_DESC;
+  // 매물 글은 인사말이 모두 같으므로 조건(가격·면적·층)을 설명문으로 씁니다.
+  const desc = property
+    ? truncate([property.title, property.price, String(property.area_floor || "").replace("㎡", "㎡(계약면적)").trim(), property.address, `${SITE_NAME} ${OFFICE_PHONE}`].filter(Boolean).join(" · "), 150)
+    : bodyDesc;
+  const image = (property && property.image_url) || `${SITE_URL}/agent.jpg`;
   const url = postUrl(post.id);
   const hub = hubForCategory(post.category);
 
@@ -32,7 +47,7 @@ function renderPage(post, related) {
     articleSection: post.category || undefined,
     mainEntityOfPage: url,
     url,
-    image: `${SITE_URL}/agent.jpg`,
+    image,
     inLanguage: "ko-KR",
     author: { "@id": PERSON_ID },
     publisher: { "@id": AGENT_ID },
@@ -49,13 +64,19 @@ function renderPage(post, related) {
     ],
   };
 
-  const hubLink = hub
+  const photo = property && property.image_url
+    ? `<img src="${escapeHtml(property.image_url)}" alt="${escapeHtml(property.title || post.title || "")}" class="w-full rounded-xl mb-lg"/>`
+    : "";
+
+  const hubLink = property
+    ? `<p class="mt-lg"><a href="/properties" class="text-primary font-bold underline">하남 미사 매물 전체 보기 →</a></p>`
+    : hub
     ? `<p class="mt-lg"><a href="${hub.path}" class="text-primary font-bold underline">${escapeHtml(hub.label)} 전체 보기 →</a></p>`
     : "";
 
   const relatedHtml = related.length
-    ? `<section class="mt-xl" aria-label="다른 글">
-<h2 class="font-bold text-ink text-lg mb-md">다른 글 보기</h2>
+    ? `<section class="mt-xl" aria-label="${property ? "다른 매물" : "다른 글"}">
+<h2 class="font-bold text-ink text-lg mb-md">${property ? "다른 매물 보기" : "다른 글 보기"}</h2>
 <ul class="bg-canvas rounded-xl shadow-sm border border-divider/20 divide-y divide-divider/20">
 ${related
   .map(
@@ -71,6 +92,7 @@ ${related
 <span class="text-primary font-bold text-xs uppercase tracking-wider">${escapeHtml(post.category || "")}</span>
 <h1 class="font-display-hero text-2xl md:text-display-hero text-ink mt-sm mb-sm">${escapeHtml(post.title || "")}</h1>
 <p class="text-muted text-sm mb-lg"><time datetime="${escapeHtml(post.date || "")}">${escapeHtml(post.date || "")}</time></p>
+${photo}
 <div id="post-content">${renderMarkdown(post.content || "")}</div>
 ${sellBanner()}
 ${authorBox()}
@@ -106,7 +128,7 @@ ${relatedHtml}`;
 })();
 </script>`;
 
-  return renderShell({ title, desc, url, ogType: "article", published: post.date, ld, main, script });
+  return renderShell({ title, desc, url, ogType: "article", published: post.date, ld, main, script, image });
 }
 
 function renderNotFound() {
@@ -149,7 +171,10 @@ export default async function handler(req, res) {
 
     // 새 배포가 나가면 CDN 캐시는 자동으로 갱신됩니다. (GitHub 최신본으로 만든 페이지는 짧게만 캐시)
     res.setHeader("Cache-Control", fresh ? "public, s-maxage=60" : "public, s-maxage=3600, stale-while-revalidate=86400");
-    res.status(200).send(renderPage(post, pickRelated(post, posts)));
+    const properties = loadBundledProperties();
+    const property = properties.find((p) => String(p.post_id) === id) || null;
+    const related = property ? pickRelatedListings(property, properties, posts) : pickRelated(post, posts);
+    res.status(200).send(renderPage(post, related, property));
   } catch (err) {
     res.setHeader("Cache-Control", "no-store");
     res.status(500).send(`게시글을 불러오지 못했습니다: ${String(err && err.message ? err.message : err)}`);
